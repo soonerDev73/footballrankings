@@ -255,11 +255,11 @@ games.forEach(game => {
       const oppNegQS = !!(teamStatsSeed[oppName] && teamStatsSeed[oppName].qualityTotal < 0);
 
       if (won) {
-        if (oppNegQS) qualityChange = 1.20;
-        else if (trueAway && bigWin) qualityChange = 2.00;
-        else if (!trueAway && bigWin) qualityChange = 1.70;
-        else if (trueAway && !bigWin) qualityChange = 1.70;
-        else qualityChange = 1.50;
+        if (oppNegQS) qualityChange = 1.50;
+        else if (trueAway && bigWin) qualityChange = 2.60;
+        else if (!trueAway && bigWin) qualityChange = 2.20;
+        else if (trueAway && !bigWin) qualityChange = 2.20;
+        else qualityChange = 2.0;
       } else {
         const closeLoss = (margin < 0) && ((-margin) < 8);
         if (oppNegQS) qualityChange = -1.10;
