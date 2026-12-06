@@ -285,11 +285,11 @@ games.forEach(game => {
         else qualityChange = 1.00;
       } else {
         const closeLoss = (margin < 0) && ((-margin) < 8);
-        if (oppNegQS) qualityChange = -1.30;
-        else if (trueAway && closeLoss) qualityChange = -0.3;
-        else if (!trueAway && closeLoss) qualityChange = -0.55;
-        else if (trueAway && !closeLoss) qualityChange = -0.85;
-        else qualityChange = -1.15;
+        if (oppNegQS) qualityChange = -1.50;
+        else if (trueAway && closeLoss) qualityChange = -0.5;
+        else if (!trueAway && closeLoss) qualityChange = -0.8;
+        else if (trueAway && !closeLoss) qualityChange = -0.8;
+        else qualityChange = -1.25;
       }
     }
 
