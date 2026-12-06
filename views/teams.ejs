@@ -362,14 +362,14 @@ const oppNegQS   = !!(teamStatsSeed[oppName] && teamStatsSeed[oppName].qualityTo
 
 
                 if (won) {
-                  if (oppNegQS) qualityChange = 1.20;
-                  else if (trueAway && bigWin) qualityChange = 2.00;
-                  else if (!trueAway && bigWin) qualityChange = 1.70;
-                  else if (trueAway && !bigWin) qualityChange = 1.70;
-                  else qualityChange = 1.50;
+                  if (oppNegQS) qualityChange = 1.50;
+                  else if (trueAway && bigWin) qualityChange = 2.60;
+                  else if (!trueAway && bigWin) qualityChange = 2.20;
+                  else if (trueAway && !bigWin) qualityChange = 2.20;
+                  else qualityChange = 2.0;
                 } else {
                   const closeLoss = (margin < 0) && ((-margin) < 8);
-                  if (oppNegQS) qualityChange = -1.10;
+                  if (oppNegQS) qualityChange = -1.50;
                   else if (trueAway && closeLoss) qualityChange = -0.20;
                   else if (!trueAway && closeLoss) qualityChange = -0.40;
                   else if (trueAway && !closeLoss) qualityChange = -0.70;
@@ -393,11 +393,11 @@ const oppNegQS   = !!(teamStatsSeed[oppName] && teamStatsSeed[oppName].qualityTo
                   else qualityChange = 1.00;
                 } else {
                   const closeLoss = (margin < 0) && ((-margin) < 8);
-                  if (oppNegQS) qualityChange = -1.30;
-                  else if (trueAway && closeLoss) qualityChange = -0.35;
-                  else if (!trueAway && closeLoss) qualityChange = -0.55;
-                  else if (trueAway && !closeLoss) qualityChange = -0.85;
-                  else qualityChange = -1.15;
+                  if (oppNegQS) qualityChange = -1.50;
+                  else if (trueAway && closeLoss) qualityChange = -0.5;
+                  else if (!trueAway && closeLoss) qualityChange = -0.8;
+                  else if (trueAway && !closeLoss) qualityChange = -0.8;
+                  else qualityChange = -1.25;
                 }
               }
 
